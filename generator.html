@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ИИ Генератор | GigaChat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="generator.html">🤖 ИИ Генератор</a>
+        <a href="favorites.html">⭐ Избранное</a>
+    </nav>
+
+    <div class="container">
+        <h1>GigaChat — нейросеть от Сбера</h1>
+        
+        <div class="card">
+            <h2>Опиши тему проекта</h2>
+            <textarea id="prompt" rows="3" placeholder="Пример: веб-приложение для изучения английского"></textarea>
+            <button onclick="askGigaChat()">Спросить ИИ</button>
+            
+            <div id="loading" style="display:none" class="loading">ИИ думает...</div>
+            <div id="response" class="box ai-box"></div>
+            
+            <button id="saveBtn" style="display:none" onclick="saveCurrentIdea()">⭐ Сохранить идею</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

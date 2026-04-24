@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Избранное | Идеи</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="generator.html">🤖 ИИ Генератор</a>
+        <a href="favorites.html">⭐ Избранное</a>
+    </nav>
+
+    <div class="container">
+        <h1>Сохранённые идеи</h1>
+        
+        <div class="card">
+            <div class="fav-header">
+                <button onclick="clearAllFavorites()">🗑️ Очистить всё</button>
+                <span id="count" class="badge">0 идей</span>
+            </div>
+            <div id="favoritesList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
